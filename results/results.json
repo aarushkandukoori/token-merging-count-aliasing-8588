@@ -1,0 +1,13 @@
+{
+  "n_videos": 160,
+  "mae_rel_k1": 0.0049,
+  "mae_rel_k2": 0.0046,
+  "mae_rel_k4": 0.0758,
+  "mae_rel_k8": 0.4504,
+  "mae_rel_k16": 0.8531,
+  "within1_k1": 1.0,
+  "within1_k8": 0.3563,
+  "err_ratio_lt_0.4": 0.0084,
+  "err_ratio_0.4_0.6": 0.1095,
+  "err_ratio_gt_0.6": 0.8471
+}
